@@ -4,7 +4,13 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+
+            #region th_question1
+            /*
+             * hide implements of method 
+             * to reduce redundancy
+             */
+            #endregion
         }
     }
 }
