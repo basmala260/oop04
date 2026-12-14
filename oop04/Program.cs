@@ -20,7 +20,7 @@
               * 
              #endregion*/
 
-            #region question2
+            /*#region question2
             /*
              *abstract class:with inheritance(is a relationship)
              *               has fields
@@ -30,6 +30,11 @@
              *interface: not allowed to use fields,constructor
              *           has abstract method,default interface method 
              *           allow public , private for (default interface methid)
+            #endregion*/
+
+            #region question2
+            /*
+             *when classes(not is a relationship) need the same method with different implementation
              */
             #endregion
 
