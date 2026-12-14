@@ -12,12 +12,24 @@
             #endregion
             */
 
-            #region th_question2
+            /* #region th_question2
+             /*
+              * because each class implements method in a  different way
+              * i use abstraction to make every class implement in its own way
+              * but the same signature
+              * 
+             #endregion*/
+
+            #region question2
             /*
-             * because each class implements method in a  different way
-             * i use abstraction to make every class implement in its own way
-             * but the same signature
-             * 
+             *abstract class:with inheritance(is a relationship)
+             *               has fields
+             *               has property,abstract method,method,constructor
+             *               allow public,private,protected
+             *               
+             *interface: not allowed to use fields,constructor
+             *           has abstract method,default interface method 
+             *           allow public , private for (default interface methid)
              */
             #endregion
 
