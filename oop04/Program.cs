@@ -32,11 +32,18 @@
              *           allow public , private for (default interface methid)
             #endregion*/
 
-            #region question2
-            /*
-             *when classes(not is a relationship) need the same method with different implementation
-             */
+            /* #region question2
+              *when classes(not is a relationship) need the same method with different implementation
+             #endregion*/
+
+            #region question3
+              /*
+               * inherit from one class 
+               * implments one or more interfaces
+               */
             #endregion
+
+
 
 
         }
