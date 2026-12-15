@@ -1,4 +1,7 @@
-﻿namespace oop04
+﻿using oop4;
+using System.Data;
+
+namespace oop04
 {
     internal class Program
     {
@@ -36,13 +39,49 @@
               *when classes(not is a relationship) need the same method with different implementation
              #endregion*/
 
-            #region question3
-              /*
-               * inherit from one class 
-               * implments one or more interfaces
-               */
-            #endregion
+            /* #region question3
+               /*
+                * inherit from one class 
+                * implments one or more interfaces
+             #endregion
+             */
 
+            #region practical
+            DeliveryAddress address = new DeliveryAddress("---", ",,,", 1);
+            StandardShipment standard = new StandardShipment("SH001","laptop",3,95,address,"ready");
+            ExpressShipment express = new ExpressShipment("SH001", "laptop", 3, 95, address, "ready", 50);
+            InternationalShipment inter=new InternationalShipment("SH001", "laptop", 3, 95, address, "ready","000",30);
+            DeliveryCenter center = new DeliveryCenter();
+
+            center.AddShipment(standard); 
+            center.AddShipment(inter);
+            center.AddShipment(express);
+            center.PrintAllShipments();
+            center.PrintTrackingStatuses();
+            center.PrintInsurance();
+
+            ITrackable[] array =
+            {
+                standard,
+                express,
+                inter
+            };
+           foreach(ITrackable track in array)
+            {
+                Console.WriteLine(track.GetTrackingStatus());
+            }
+
+            IInsurable[] array2=
+             {
+                standard,
+                express,
+                inter
+            };
+            foreach(IInsurable insur in array2)
+            {
+                Console.WriteLine(insur.CalculateInsurance());
+            }
+            #endregion
 
 
 
